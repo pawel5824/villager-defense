@@ -5,7 +5,7 @@ Ten plik jest częścią paczki i wyjaśnia, co zrobić, jeśli nie chcesz
 mieć moda serwera w folderze "mods".
 
 Co to za mod?
-- Plik nazywa się serwer-mod-1.0.1.jar (wcześniej raft-hud-1.0.0.jar).
+- Plik nazywa się serwer-mod-1.0.2.jar (wcześniej raft-hud-1.0.0.jar).
 - Leży w folderze "mods" Twojej instancji Minecrafta.
 - Dodaje ekranowe tabelki i paski serwera.
 - Serwer działa też bez niego — zobaczysz wtedy zwykły pasek bossa i tabelę.
@@ -15,7 +15,7 @@ Jeśli NIE chcesz moda i NIE chcesz, żeby pobierał się sam:
 2. W launcherze (Prism/MultiMC) otwórz ustawienia instancji.
 3. Znajdź "Custom commands" / "Własne komendy" i wyłącz lub usuń linię,
    która uruchamia AKTUALIZUJ-MODA-CICHO.vbs (albo AKTUALIZUJ-MODA.bat).
-4. Usuń z folderu "mods" plik serwer-mod-1.0.1.jar.
+4. Usuń z folderu "mods" plik serwer-mod-1.0.2.jar.
    Jeśli jest tam stary plik raft-hud-1.0.0.jar, też go usuń.
 5. Nie usuwaj Fabric API ani całego folderu "mods".
 6. Uruchamiaj Minecraft normalnie z launchera, a nie przez launch-vd.bat
@@ -23,7 +23,7 @@ Jeśli NIE chcesz moda i NIE chcesz, żeby pobierał się sam:
 
 Jeśli chcesz zachować plik, ale nie chcesz, żeby gra go ładowała:
 - Zrób obok folderu "mods" folder "mods-nieaktywne".
-- Przenieś do niego serwer-mod-1.0.1.jar (i stare raft-hud-*.jar).
+- Przenieś do niego serwer-mod-1.0.2.jar (i stare raft-hud-*.jar).
 - Minecraft ładuje tylko pliki z folderu "mods", więc mod nie będzie działał.
 - Nie zostawiaj dwóch kopii w "mods": stara i nowa kopia tego samego moda
   mogą wysypać grę.

@@ -14,7 +14,7 @@ hash = "bfbcdaaa660d669f647bfc2a63e6654ea35d8f294077069c5fe37d95457cfaa4"
 
 [[files]]
 file = "JAK-WYLACZYC-AUTOUPDATE.txt"
-hash = "06c9829d3307ff2db5c01f7268378b8a9fa42a0c2d832b2a3316ce5c0b2bae67"
+hash = "e9f9107f7c2f111ae4578e034ad96dc2f0e970e1b0be85d15df070f2cfcd6375"
 
 [[files]]
 file = "README.md"
@@ -34,8 +34,8 @@ hash = "6b342a83e9736f0832e750c8d631273cf600305d73b32c8bd6a977811f6972ee"
 metafile = true
 
 [[files]]
-file = "mods/serwer-mod-1.0.1.jar"
-hash = "4be65722f326ff14ccba5d1200ac401d248fae5141a9ec18f6e0b7b14d962621"
+file = "mods/serwer-mod-1.0.2.jar"
+hash = "2bd4f09bdb4be73fb3457e9dad46183871b4ee0b0d4792239f4c1cd5103efce1"
 
 [[files]]
 file = "packwiz-installer-bootstrap.jar"
