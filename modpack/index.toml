@@ -14,11 +14,11 @@ hash = "bfbcdaaa660d669f647bfc2a63e6654ea35d8f294077069c5fe37d95457cfaa4"
 
 [[files]]
 file = "JAK-WYLACZYC-AUTOUPDATE.txt"
-hash = "e9f9107f7c2f111ae4578e034ad96dc2f0e970e1b0be85d15df070f2cfcd6375"
+hash = "2d74169ac8d5e9a4295da2d44ecd9c3de6854b29a64c040103473c2ef274c093"
 
 [[files]]
 file = "README.md"
-hash = "35c623ecf7b4d8e86a3e430844289f68db51a61628d8d7d000b30066a8da486a"
+hash = "eff54314839d62abe829587f6788401a0103211e9c047cb494c7933b204b3a78"
 
 [[files]]
 file = "build-and-publish.bat"
@@ -34,8 +34,8 @@ hash = "6b342a83e9736f0832e750c8d631273cf600305d73b32c8bd6a977811f6972ee"
 metafile = true
 
 [[files]]
-file = "mods/serwer-mod-1.0.2.jar"
-hash = "2bd4f09bdb4be73fb3457e9dad46183871b4ee0b0d4792239f4c1cd5103efce1"
+file = "mods/serwer-mod-1.0.3.jar"
+hash = "a1c9d69477e53241cca7c69163f164945af9a63130e5ca9ffd37a710818f4a70"
 
 [[files]]
 file = "packwiz-installer-bootstrap.jar"
@@ -666,6 +666,10 @@ file = "resourcepacks/serwer-hud/assets/villagerdefense/font/flags.json"
 hash = "3afc6a6d5197faec62bd2e149b0e7d4d172ae9f8f8a51bb95c7fe91dd38ea7e6"
 
 [[files]]
+file = "resourcepacks/serwer-hud/assets/villagerdefense/font/gui.json"
+hash = "873e7676b5841c6f20a649605cf224a45e72a214780973d7595225f1c09960aa"
+
+[[files]]
 file = "resourcepacks/serwer-hud/assets/villagerdefense/font/hp_bar.json"
 hash = "0c22b65cee82552a082b0a78a7e16b2dac6c4f3c22ec256f2d5b069c7e12b84d"
 
@@ -720,6 +724,18 @@ hash = "167b48416bdfc3d8bd6db81ca948b8ef6b1905da7a467fff9f0cda92b9c219e2"
 [[files]]
 file = "resourcepacks/serwer-hud/assets/villagerdefense/textures/font/flags.png"
 hash = "bf92b2abed43d3102c2ba4b34f24c8d2f955930031d831df6f0f77598723f7f4"
+
+[[files]]
+file = "resourcepacks/serwer-hud/assets/villagerdefense/textures/font/gui_accented.png"
+hash = "a6cb7e36e27503bddd4c80cd4ea97eb19220a716d7905ac725dac33d56c49685"
+
+[[files]]
+file = "resourcepacks/serwer-hud/assets/villagerdefense/textures/font/gui_ascii.png"
+hash = "3aa4a16a2330588ac461057955fd100e59c7bd67f8e2abd4898fab7bc55cf837"
+
+[[files]]
+file = "resourcepacks/serwer-hud/assets/villagerdefense/textures/font/gui_nonlatin_european.png"
+hash = "b6ff36903f9372c70166b373118c18782baf3f394dc02cbd4ce9e75bee7d8650"
 
 [[files]]
 file = "resourcepacks/serwer-hud/assets/villagerdefense/textures/font/hp_bar.png"
